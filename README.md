@@ -1,4 +1,4 @@
-## # Hi, I'm Summer 👋
+## Hi, I'm Summer 👋
 
 **English** · [中文](README.zh-CN.md)
 
