@@ -6,7 +6,7 @@ I'm a triathlete, an avid reader, and a curious explorer of artificial intellige
 
 I enjoy pushing my physical limits, challenging my assumptions through reading, and experimenting with emerging technologies.
 
-I'm particularly interested in bridging the gap between AI and the physical world — turning ideas into meaningful, real-world experiences. 
+I'm particularly interested in bridging the gap between AI and the physical world, turning ideas into meaningful, real-world experiences. 
 
 Always learning, building, and evolving.
 
