@@ -8,8 +8,6 @@ I enjoy pushing my physical limits, challenging my assumptions through reading, 
 
 I'm particularly interested in bridging the gap between AI and the physical world — turning ideas into meaningful, real-world experiences. Always learning, building, and evolving.
 
-📕 [Xiaohongshu](https://xhslink.cn/o/4fDREDFug42) · ✍️ [WeChat Official Account](https://mp.weixin.qq.com/s/sXHSVDpb7p4K1J8B5YhI3w)
-
 ---
 
 ## 🌱 Now
